@@ -1,0 +1,142 @@
+
+/* ESTILOS GENERALES */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+/* ENCABEZADO */
+header {
+    text-align: center;
+    margin: 20px;
+}
+
+/* GRUPOS DE CAMPOS */
+.grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* CAMPOS */
+input,
+select {
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* BOTONES */
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* FORMULARIOS */
+.formulario {
+    width: 400px;
+    max-width: 90%;
+    margin: 20px auto;
+    background: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(189, 173, 173, 0.2);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.formulario h2 {
+    margin-bottom: 20px;
+}
+
+.formulario h3 {
+    background: #0e0e0e;
+    color: white;
+    border: 1px solid #050505;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.formulario p {
+    margin: 7px 0;
+    padding: 8px;
+}
+
+/* DETALLES */
+.detalle {
+    background: #000000;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 10px;
+}
+
+.detalle span {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.detalle p {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 5px 0;
+}
+
+/* BOTONES DEL FORMULARIO */
+.formulario button {
+    margin-top: 15px;
+}
+
+/* INICIO DE SESIÓN Y REGISTRO */
+.login-container {
+    width: 350px;
+    max-width: 90%;
+    margin: 80px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(2, 2, 2, 0.15);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login-container input {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login-container button {
+    border: none;
+    border-radius: 5px;
+    background: #6b6a6a;
+    color: white;
+}
+
+.login-container button:hover {
+    background: #333;
+}
+
+.login-container p {
+    margin-top: 15px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
